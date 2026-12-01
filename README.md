@@ -9,7 +9,10 @@
 
 Full-stack engineer (**Java/Spring Boot · React/TypeScript · SQL**) building business applications: software where getting the rules, approvals and calculations right matters as much as the code.
 
-I'm a technical-functional consultant at **Perenity Software** in Casablanca, working on asset-management applications: securities transactions, portfolio valuation, FIFO and weighted-average cost, and realized/unrealized gains, backed by Oracle SQL on positions, prices and cash movements.
+I'm a technical-functional consultant at **Perenity Software** in Casablanca, where I integrate **Manar**, Perenity's asset-management software, for clients. The job covers both sides of the integration:
+
+- **Technical:** setting up and configuring the platform for each client, working with their data in Oracle SQL.
+- **Finance:** translating the client's investment processes, such as securities transactions, portfolio valuation and gains and losses, into how Manar is configured.
 
 ENSA Agadir engineering graduate · Arabic (native) · French (C2) · English (advanced)
 
