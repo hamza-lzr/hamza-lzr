@@ -114,48 +114,48 @@ A public website, a JWT-secured client portal and an administrative back office,
 <tr>
 <td><b>Backend</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Java_21-0B2630?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
-  <img src="https://img.shields.io/badge/Spring_Security-0B2630?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/Hibernate-0B2630?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" />
+  <img src="https://img.shields.io/badge/Java_21-0B2630?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21" height="26" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" height="26" />
+  <img src="https://img.shields.io/badge/Spring_Security-0B2630?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" height="26" />
+  <img src="https://img.shields.io/badge/Hibernate-0B2630?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" height="26" />
 </td>
 </tr>
 <tr>
 <td><b>Frontend</b></td>
 <td>
-  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-0B2630?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0B2630?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26" />
+  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="26" />
+  <img src="https://img.shields.io/badge/Vite-0B2630?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" height="26" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0B2630?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="26" />
 </td>
 </tr>
 <tr>
 <td><b>Data & security</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Oracle_SQL-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" />
-  <img src="https://img.shields.io/badge/OAuth2_%2F_OIDC-0B2630?style=flat-square&logo=openid&logoColor=F78C40" alt="OAuth2 / OIDC" />
+  <img src="https://img.shields.io/badge/Oracle_SQL-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle SQL" height="26" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="26" />
+  <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" height="26" />
+  <img src="https://img.shields.io/badge/OAuth2_%2F_OIDC-0B2630?style=flat-square&logo=openid&logoColor=F78C40" alt="OAuth2 / OIDC" height="26" />
 </td>
 </tr>
 <tr>
 <td><b>Testing & quality</b></td>
 <td>
-  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Mockito-0B2630?style=flat-square" alt="Mockito" />
-  <img src="https://img.shields.io/badge/Playwright-0B2630?style=flat-square" alt="Playwright" />
-  <img src="https://img.shields.io/badge/k6-0B2630?style=flat-square&logo=k6&logoColor=7D64FF" alt="k6" />
-  <img src="https://img.shields.io/badge/SonarQube-0B2630?style=flat-square&logo=sonarqubeserver&logoColor=4E9BCD" alt="SonarQube" />
+  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" height="26" />
+  <img src="https://img.shields.io/badge/Mockito-0B2630?style=flat-square" alt="Mockito" height="26" />
+  <img src="https://img.shields.io/badge/Playwright-0B2630?style=flat-square" alt="Playwright" height="26" />
+  <img src="https://img.shields.io/badge/k6-0B2630?style=flat-square&logo=k6&logoColor=7D64FF" alt="k6" height="26" />
+  <img src="https://img.shields.io/badge/SonarQube-0B2630?style=flat-square&logo=sonarqubeserver&logoColor=4E9BCD" alt="SonarQube" height="26" />
 </td>
 </tr>
 <tr>
 <td><b>Delivery & monitoring</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Docker-0B2630?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
-  <img src="https://img.shields.io/badge/Maven-0B2630?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
-  <img src="https://img.shields.io/badge/Git-0B2630?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/Prometheus-0B2630?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Docker-0B2630?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="26" />
+  <img src="https://img.shields.io/badge/Maven-0B2630?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" height="26" />
+  <img src="https://img.shields.io/badge/Git-0B2630?style=flat-square&logo=git&logoColor=F05032" alt="Git" height="26" />
+  <img src="https://img.shields.io/badge/Prometheus-0B2630?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus" height="26" />
+  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" height="26" />
 </td>
 </tr>
 </table>
