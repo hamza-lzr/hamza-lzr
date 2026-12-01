@@ -42,16 +42,6 @@ Full-stack application for employee badges, time-limited airport access and acce
 
 `Spring Boot` `React` `TypeScript` `PostgreSQL` `Keycloak`
 
-### Dirham o Sserf
-
-**Personal project · [Repository](https://github.com/hamza-lzr/dirham-app)**
-
-A React currency converter built around the way people in Morocco actually talk about money: dirhams, ryals and francs alongside foreign currencies. Cached rates with offline estimates, rate-freshness indicators and an accessible interface.
-
-<!-- TODO: add the live demo link and a screenshot. -->
-
-`React` `REST API integration` `Offline caching`
-
 **Also built:** the Ralydev web platform (2025 internship), with a public website, a JWT-secured client portal and an admin back office in Spring Boot, React and PostgreSQL.
 
 ## Tech
