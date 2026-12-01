@@ -1,26 +1,51 @@
 <div align="center">
   <img src="./assets/hero-banner.svg" alt="Hamza Lazaar — Software Development & Business Applications" width="100%" />
-  <br/><br/>
-  <a href="https://lazaar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-071A22?style=for-the-badge&logo=google-chrome&logoColor=83C5BE" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/hamza-lazaar1"><img src="https://img.shields.io/badge/LinkedIn-006D77?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </div>
+
+<h3 align="center">Full-stack engineer building business applications<br/>where the rules, approvals and calculations have to be right.</h3>
+
+<p align="center">
+  <a href="https://lazaar.netlify.app"><img src="https://img.shields.io/badge/Portfolio-071A22?style=for-the-badge&logo=googlechrome&logoColor=83C5BE" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/hamza-lazaar1"><img src="https://img.shields.io/badge/LinkedIn-006D77?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Casablanca%2C_Morocco-0B2630?style=for-the-badge&logo=googlemaps&logoColor=83C5BE" alt="Casablanca, Morocco" />
+</p>
+
+<p align="center"><sub>ENSA Agadir engineering graduate · Arabic (native) · French (C2) · English (advanced)</sub></p>
 
 <br/>
 
-Full-stack engineer (**Java/Spring Boot · React/TypeScript · SQL**) building business applications: software where getting the rules, approvals and calculations right matters as much as the code.
+## 📍 Currently
 
-I'm a technical-functional consultant at **Perenity Software** in Casablanca, where I integrate **Manar**, Perenity's asset-management software, for clients. The job covers both sides of the integration:
+**Technical-functional consultant at Perenity Software** · Casablanca · since October 2026
 
-- **Technical:** setting up and configuring the platform for each client, working with their data in Oracle SQL.
-- **Finance:** translating the client's investment processes, such as securities transactions, portfolio valuation and gains and losses, into how Manar is configured.
+I integrate **Manar**, Perenity's asset-management software, for clients. Each project has two sides:
 
-ENSA Agadir engineering graduate · Arabic (native) · French (C2) · English (advanced)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**⚙️ Technical**
+
+Setting up and configuring the platform for each client and working with their data in Oracle SQL.
+
+</td>
+<td width="50%" valign="top">
+
+**📊 Finance**
+
+Translating the client's investment processes, such as securities transactions, portfolio valuation and gains and losses, into how Manar is configured.
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ## Featured work
 
 ### Legacy HR modernization for Barid Al-Maghrib
 
-**VOID Agency · Final-year internship · February–July 2026**
+<sub>VOID AGENCY · FINAL-YEAR INTERNSHIP · FEBRUARY–JULY 2026</sub>
 
 <img src="./assets/project-modernization.svg" alt="Legacy Java EE application rebuilt as Spring Boot APIs and a React front end on the preserved Oracle data layer" width="100%" />
 
@@ -33,39 +58,110 @@ Migrated two HR processes, overtime and travel allowances, from a Java EE monoli
 
 <!-- TODO: add 1–2 shareable numbers, e.g. p95 response time from the k6 runs or the number of rules/approval levels migrated. -->
 
-`Java` `Spring Boot` `React` `TypeScript` `Oracle` `JUnit` `Mockito` `Prometheus` `Grafana` · *Client project; source is confidential.*
-
-### Badge & airport access management for Royal Air Maroc
-
-**Internship · 2025 · [Backend](https://github.com/hamza-lzr/badgesApp) · [Frontend](https://github.com/hamza-lzr/badges-app-frontend)**
-
-Full-stack application for employee badges, time-limited airport access and access requests, with separate administrator and employee experiences and role-based authorization through Keycloak.
-
-<!-- TODO: add a real screenshot or short GIF of the admin dashboard. -->
-
-`Spring Boot` `React` `TypeScript` `PostgreSQL` `Keycloak`
-
-**Also built:** the Ralydev web platform (2025 internship), with a public website, a JWT-secured client portal and an admin back office in Spring Boot, React and PostgreSQL.
-
-## Tech
-
 <p>
-  <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3" />
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Oracle_SQL-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle SQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak" />
-  <img src="https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
+  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Oracle-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle" />
+  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
 </p>
 
-Also: Spring Data JPA/Hibernate · OAuth2/OIDC · JWT · Mockito · Vitest · k6 · SonarQube · Prometheus · Maven · Vite · Tailwind CSS · Git · Linux
+<sub>Client project · source code is confidential</sub>
 
 <br/>
 
-<p align="center"><sub>Casablanca, Morocco · Open to conversations about business-application engineering. <a href="https://www.linkedin.com/in/hamza-lazaar1">Reach me on LinkedIn</a>.</sub></p>
+### More projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/project-airport.svg" alt="Airport badge and access management application" width="100%" />
+
+**Badge & airport access management**<br/>
+<sub>ROYAL AIR MAROC · INTERNSHIP · 2025</sub>
+
+Employee badges, time-limited airport access and access requests, with separate administrator and employee experiences and role-based authorization through Keycloak.
+
+<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" />
+
+[Backend](https://github.com/hamza-lzr/badgesApp) · [Frontend](https://github.com/hamza-lzr/badges-app-frontend)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="./assets/project-ralydev.svg" alt="Ralydev website, client portal and administrative back office" width="100%" />
+
+**Ralydev web platform**<br/>
+<sub>RALYDEV TECHNOLOGY · INTERNSHIP · 2025</sub>
+
+A public website, a JWT-secured client portal and an administrative back office, with content management and customer-request tracking.
+
+<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-0B2630?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+
+<sub>Internship project · source code is private</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## Tech
+
+<table>
+<tr>
+<td><b>Backend</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Java_21-0B2630?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
+  <img src="https://img.shields.io/badge/Spring_Security-0B2630?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Hibernate-0B2630?style=flat-square&logo=hibernate&logoColor=BCAE79" alt="Hibernate" />
+</td>
+</tr>
+<tr>
+<td><b>Frontend</b></td>
+<td>
+  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite-0B2630?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0B2630?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+</td>
+</tr>
+<tr>
+<td><b>Data & security</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Oracle_SQL-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" />
+  <img src="https://img.shields.io/badge/OAuth2_%2F_OIDC-0B2630?style=flat-square&logo=openid&logoColor=F78C40" alt="OAuth2 / OIDC" />
+</td>
+</tr>
+<tr>
+<td><b>Testing & quality</b></td>
+<td>
+  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" />
+  <img src="https://img.shields.io/badge/Mockito-0B2630?style=flat-square" alt="Mockito" />
+  <img src="https://img.shields.io/badge/Playwright-0B2630?style=flat-square" alt="Playwright" />
+  <img src="https://img.shields.io/badge/k6-0B2630?style=flat-square&logo=k6&logoColor=7D64FF" alt="k6" />
+  <img src="https://img.shields.io/badge/SonarQube-0B2630?style=flat-square&logo=sonarqubeserver&logoColor=4E9BCD" alt="SonarQube" />
+</td>
+</tr>
+<tr>
+<td><b>Delivery & monitoring</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Docker-0B2630?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Maven-0B2630?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+  <img src="https://img.shields.io/badge/Git-0B2630?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Prometheus-0B2630?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
+</td>
+</tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <sub>Open to conversations about business-application engineering · <a href="https://www.linkedin.com/in/hamza-lazaar1">LinkedIn</a> · <a href="https://lazaar.netlify.app">Portfolio</a></sub>
+</p>
