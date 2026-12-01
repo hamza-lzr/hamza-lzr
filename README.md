@@ -59,12 +59,12 @@ Migrated two HR processes, overtime and travel allowances, from a Java EE monoli
 <!-- TODO: add 1–2 shareable numbers, e.g. p95 response time from the k6 runs or the number of rules/approval levels migrated. -->
 
 <p>
-  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" />
-  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Oracle-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle" />
-  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" />
+  <img src="https://img.shields.io/badge/Spring_Boot_3-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 3" height="26" />
+  <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26" />
+  <img src="https://img.shields.io/badge/TypeScript-0B2630?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="26" />
+  <img src="https://img.shields.io/badge/Oracle-0B2630?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0Y4MDAwMCIgZD0iTTE2LjQxMiA0LjQxMmgtOC44MmE3LjU4OCA3LjU4OCAwIDAgMC0uMDA4IDE1LjE3Nmg4LjgyOGE3LjU4OCA3LjU4OCAwIDAgMCAwLTE1LjE3NnptLS4xOTMgMTIuNTAySDcuNzg2YTQuOTE1IDQuOTE1IDAgMCAxIDAtOS44MjhoOC40MzNhNC45MTQgNC45MTQgMCAxIDEgMCA5LjgyOHoiLz48L3N2Zz4%3D" alt="Oracle" height="26" />
+  <img src="https://img.shields.io/badge/JUnit_5-0B2630?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit 5" height="26" />
+  <img src="https://img.shields.io/badge/Grafana-0B2630?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana" height="26" />
 </p>
 
 <sub>Client project · source code is confidential</sub>
@@ -84,7 +84,7 @@ Migrated two HR processes, overtime and travel allowances, from a Java EE monoli
 
 Employee badges, time-limited airport access and access requests, with separate administrator and employee experiences and role-based authorization through Keycloak.
 
-<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" />
+<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" height="26" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="26" /> <img src="https://img.shields.io/badge/Keycloak-0B2630?style=flat-square&logo=keycloak&logoColor=83C5BE" alt="Keycloak" height="26" />
 
 [Backend](https://github.com/hamza-lzr/badgesApp) · [Frontend](https://github.com/hamza-lzr/badges-app-frontend)
 
@@ -98,7 +98,7 @@ Employee badges, time-limited airport access and access requests, with separate 
 
 A public website, a JWT-secured client portal and an administrative back office, with content management and customer-request tracking.
 
-<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-0B2630?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" />
+<img src="https://img.shields.io/badge/Spring_Boot-0B2630?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" height="26" /> <img src="https://img.shields.io/badge/React-0B2630?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26" /> <img src="https://img.shields.io/badge/PostgreSQL-0B2630?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" height="26" /> <img src="https://img.shields.io/badge/JWT-0B2630?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" height="26" />
 
 <sub>Internship project · source code is private</sub>
 
